@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dear Reshma ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#ff6b81,#ff8fa3,#ffc2d1);
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:70px;
+    text-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+#typing{
+    font-size:28px;
+    margin-top:20px;
+    min-height:40px;
+}
+
+.btn{
+    margin-top:40px;
+    padding:15px 40px;
+    background:white;
+    color:#ff3b6b;
+    border:none;
+    border-radius:40px;
+    font-size:20px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    background:#ff3b6b;
+    color:white;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    margin-bottom:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.card h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.card p{
+    line-height:1.8;
+    font-size:20px;
+}
+
+.quote{
+    text-align:center;
+    font-size:32px;
+    margin-top:60px;
+    font-style:italic;
+}
+
+footer{
+    background:rgba(0,0,0,.2);
+    text-align:center;
+    padding:25px;
+}
+
+.heart{
+    position:fixed;
+    top:-50px;
+    color:red;
+    animation:fall linear infinite;
+    z-index:-1;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-100px);
+    }
+    to{
+        transform:translateY(120vh);
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>❤️ Dear Reshma ❤️</h1>
+
+<div id="typing"></div>
+
+<button class="btn" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
+Read My Heart
+</button>
+
+</header>
+
+<section id="story">
+
+<div class="card">
+<h2>🌸 Where It All Started</h2>
+
+<p>
+It has only been around five or six days since I met you during our
+Class 11 Welcome Dance Practice.
+
+I still remember the very first time I saw you.
+
+I don't know how to explain it,
+but something about your smile and your presence caught my attention.
+
+That first impression never left my heart.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💖 My Feelings</h2>
+
+<p>
+People say that love needs time.
+
+Maybe they're right.
+
+But sometimes,
+one small moment is enough for someone to become special.
+
+Since the day I met you,
+I've found myself thinking about you every day.
+
+You may not even realize it,
+but you've become someone I genuinely care about.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>❤️ The Truth</h2>
+
+<p>
+I know you haven't accepted my feelings.
+
+Maybe you never will.
+
+And that's completely your choice.
+
+I respect your decision and your happiness more than anything.
+
+Still...
+
+Every single day,
+I quietly hope that one day
+you might understand what's in my heart.
+
+Not because I want to pressure you...
+
+But because my feelings for you are sincere.
+
+If that day never comes,
+I'll still be thankful that I got the chance to meet someone like you.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌹 One Last Message</h2>
+
+<p>
+Dear Reshma,
+
+Thank you for being the reason behind so many smiles that you never even saw.
+
+Whether my feelings are accepted someday
+or remain only inside my heart,
+
+I will always remember the day
+our paths crossed during dance practice.
+
+I wish you nothing but happiness,
+today and always.
+
+❤️
+</p>
+
+</div>
+
+<div class="quote">
+"Some people enter our life for only a few moments, yet stay in our hearts for years."
+</div>
+
+</section>
+
+<footer>
+Made with ❤️ and respect.
+</footer>
+
+<script>
+
+const message="You became unforgettable from the very first day... ❤️";
+
+let i=0;
+
+function typing(){
+if(i<message.length){
+document.getElementById("typing").innerHTML+=message.charAt(i);
+i++;
+setTimeout(typing,70);
+}
+}
+
+typing();
+
+for(let i=0;i<100;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤";
+
+heart.style.left=Math.random()*100+"%";
+
+heart.style.fontSize=(15+Math.random()*30)+"px";
+
+heart.style.opacity=Math.random();
+
+heart.style.animationDuration=(4+Math.random()*6)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
